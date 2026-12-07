@@ -1,23 +1,81 @@
-<h1 align="center">Hi 👋, I'm Diego Naranjo</h1>
-<h3 align="center">A passionate Full-Stack Developer and AI and Cloud enthusiastic from Costa Rica</h3>
+<p align="right"><a href="#english">English</a> · <a href="#español">Español</a></p>
 
-- 🔭 I’m currently working on [Bokitas](https://github.com/diegoalonsonm/bokitas)
+<a id="english"></a>
 
-- 🌱 I’m currently learning **AI Assisted development, Cloud Computing, Design System, n8n, SQL Databases, Full-Stack Development**
+## English
 
-- 👨‍💻 All of my projects are available at [https://www.dnmstudio.io/](https://www.dnmstudio.io/)
+# Hi, I'm Diego 👋
 
-- 💬 Ask me about **AI in my day-to-day, Agentic AI, Automations**
+**Software Engineer moving into cloud/platform engineering**, based in Costa Rica.
 
-- 📫 How to reach me **diegoalonsonm@gmail.com**
+I build and maintain production web systems, from clean-architecture APIs and role-based access control to CI/CD pipelines that deploy to Azure and self-hosted servers. Now I'm going deeper into the infrastructure behind applications: containers, infrastructure as code, orchestration and observability.
 
-- ⚡ Fun fact **I'm a runner!**
+### Tech stack
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/diegonaranjo03" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="diegonaranjo03" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/diegoalonsonm" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="diegoalonsonm" height="30" width="40" /></a>
-</p>
+- **Cloud & DevOps:** Azure, Azure DevOps, GitHub Actions, Docker, Linux, Caddy, Tailscale
+- **Backend:** TypeScript, Node.js, NestJS, .NET (C#), Python, FastAPI
+- **Frontend:** Next.js, React
+- **Data:** PostgreSQL, Supabase
+- **AI:** LangGraph, LangChain, RAG
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://angular.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angularjs/angularjs-original-wordmark.svg" alt="angularjs" width="40" height="40"/> </a> <a href="https://azure.microsoft.com/en-in/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="azure" width="40" height="40"/> </a> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.chartjs.org" target="_blank" rel="noreferrer"> <img src="https://www.chartjs.org/media/logo-title.svg" alt="chartjs" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://dotnet.microsoft.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" alt="dotnet" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://mariadb.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/mariadb/mariadb-icon.svg" alt="mariadb" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+### Currently learning
+
+- Terraform (infrastructure as code)
+- Kubernetes
+- Microsoft Azure Administrator (**AZ-104**)
+
+### Selected projects
+
+| Project | What it is |
+| --- | --- |
+| [ayudas-rstc](https://github.com/diegoalonsonm/ayudas-rstc) | Social-assistance system for a diocese's pastoral office. NestJS API in clean architecture, a Next.js BFF, Postgres RLS, encrypted national IDs, Docker Compose + Caddy on a self-hosted server, and GitHub Actions deploying over Tailscale. |
+| [ideal-guacamole](https://github.com/diegoalonsonm/ideal-guacamole) | TypeScript framework for agent-based development pipelines on GitHub, with contract-first testing, a pipeline state machine with human approval gates, and traceability. |
+| [Seguridad](https://github.com/diegoalonsonm/Seguridad) | .NET 8 authentication API with JWT and roles in a layered architecture, with GitHub Actions deploying to Azure App Service and Azure SQL (DACPAC). |
+| [lang-graph](https://github.com/diegoalonsonm/lang-graph) | LangGraph practice: state graphs, conditional routing and loops, then agents with tools, memory and RAG over a PDF with Chroma. |
+
+### Contact
+
+- 🌐 Portfolio: [dnmstudio.io](https://www.dnmstudio.io/)
+- 💼 LinkedIn: [linkedin.com/in/diegonaranjo03](https://www.linkedin.com/in/diegonaranjo03)
+- 📫 Email: diegoalonsonm@gmail.com
+
+---
+
+<a id="español"></a>
+
+## Español
+
+# ¡Hola, soy Diego! 👋
+
+**Ingeniero de software en transición hacia cloud/platform engineering**, desde Costa Rica.
+
+Construyo y mantengo sistemas web en producción, desde APIs con arquitectura limpia y control de acceso por roles hasta pipelines de CI/CD que despliegan en Azure y en servidores propios. Ahora estoy profundizando en la infraestructura que hay detrás de las aplicaciones: contenedores, infraestructura como código, orquestación y observabilidad.
+
+### Stack técnico
+
+- **Cloud y DevOps:** Azure, Azure DevOps, GitHub Actions, Docker, Linux, Caddy, Tailscale
+- **Backend:** TypeScript, Node.js, NestJS, .NET (C#), Python, FastAPI
+- **Frontend:** Next.js, React
+- **Datos:** PostgreSQL, Supabase
+- **IA:** LangGraph, LangChain, RAG
+
+### Aprendiendo ahora
+
+- Terraform (infraestructura como código)
+- Kubernetes
+- Microsoft Azure Administrator (**AZ-104**)
+
+### Proyectos destacados
+
+| Proyecto | Qué es |
+| --- | --- |
+| [ayudas-rstc](https://github.com/diegoalonsonm/ayudas-rstc) | Sistema de ayudas sociales para la pastoral de una diócesis. API NestJS con arquitectura limpia, BFF en Next.js, RLS en Postgres, cédulas cifradas, Docker Compose + Caddy en un servidor propio, y GitHub Actions que despliega por Tailscale. |
+| [ideal-guacamole](https://github.com/diegoalonsonm/ideal-guacamole) | Framework en TypeScript para pipelines de desarrollo basados en agentes sobre GitHub, con testing contract-first, una máquina de estados del pipeline con aprobaciones humanas y trazabilidad. |
+| [Seguridad](https://github.com/diegoalonsonm/Seguridad) | API de autenticación en .NET 8 con JWT y roles en arquitectura por capas, con GitHub Actions que despliega en Azure App Service y Azure SQL (DACPAC). |
+| [lang-graph](https://github.com/diegoalonsonm/lang-graph) | Práctica de LangGraph: grafos de estado, ruteo condicional y ciclos, y luego agentes con herramientas, memoria y RAG sobre un PDF con Chroma. |
+
+### Contacto
+
+- 🌐 Portafolio: [dnmstudio.io](https://www.dnmstudio.io/)
+- 💼 LinkedIn: [linkedin.com/in/diegonaranjo03](https://www.linkedin.com/in/diegonaranjo03)
+- 📫 Correo: diegoalonsonm@gmail.com
